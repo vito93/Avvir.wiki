@@ -1,4 +1,6 @@
 # Users
+## Registration
+For the MVP it is essential to develop a user registration process based on email. The only limitation is that addresses from only some mail services will be allwed.
 ## Authentication & Authorization
 Main user ID is considered as a generated UIN - User Identification Number. Concept of the generation algorithm is in discussion (as of December 2022).
 UIN is a permanent field in user info.
