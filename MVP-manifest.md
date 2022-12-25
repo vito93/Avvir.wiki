@@ -10,3 +10,10 @@ Users should be authenticated by a UIN - Password pair as a minimum. Other optio
 A contact list is formed of user2user "friend"-request (FR). A FR may have one of the 3 statuses: pending, accepted, rejected.
 A user may also be blocked/banned by a user if they are added into one's Ban List (BL). A user in one's BL can not send FR to this user.
 
+#Messaging
+##User2User
+Avvir's main feature - private instant messaging between users. Users may send each other, make replies to each other's, resend messages from other users/groups/channels. User2User messaging should have its own privacy settings. On the privacy settings depends the contact list usage - as a whitelist or as a quick access users list.
+##Groups
+Users can create groups and add members to them. Members may get one of the 3 roles: Member, Moderator, Owner. The Member role means a user can read/write/comment group messages. The Moderator role gives the user the permission to delete messages, ban users, invite users in case of a private group. The owner has the same permissions as the Moderator role but with the addition of the feature of assigning Moderators/Owners and deleting the group.
+
+Group messages can have comments. 
