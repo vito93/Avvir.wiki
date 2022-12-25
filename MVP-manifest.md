@@ -17,3 +17,6 @@ Avvir's main feature - private instant messaging between users. Users may send e
 Users can create groups and add members to them. Members may get one of the 3 roles: Member, Moderator, Owner. The Member role means a user can read/write/comment group messages. The Moderator role gives the user the permission to delete messages, ban users, invite users in case of a private group. The owner has the same permissions as the Moderator role but with the addition of the feature of assigning Moderators/Owners and deleting the group.
 
 Group messages can have comments. 
+
+## Channels
+Channel is a "set" of readonly messages. Channel messages can have comments on them.
