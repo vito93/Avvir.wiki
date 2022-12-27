@@ -21,7 +21,7 @@ Group messages can have comments.
 ## Channels
 Channel is a "set" of readonly messages. Channel messages can have comments on them. Channels should have their own privacy settings regarding membership and commenting. Channel roles are similar to group roles. The only limitation for the Member role is that user can not post channel messages - only comments, if allowed.
 
-## Architecture elements
+# Architecture elements
 MVP implementations implies development of the first versions of the following applications:
 
 * Database
