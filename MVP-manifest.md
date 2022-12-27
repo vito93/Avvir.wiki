@@ -24,6 +24,6 @@ Channel is a "set" of readonly messages. Channel messages can have comments on t
 ## Architecture elements
 MVP implementations implies development of the first versions of the following applications:
 
-Database
-Middleware API service
-Desktop client
+* Database
+* Middleware API service
+* Desktop client
