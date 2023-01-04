@@ -32,9 +32,13 @@ MVP implementations implies development of the first versions of the following a
 * User registration;
 * User authentication;
 * User's contact list, consisting of contacts, groups and channels;
-* User2User friend requests;
+* User2User friend requests (FR);
+* * Managing user's Ban List;
+* * Sending a FR
+* * Accepting or rejecting a FR
 * Group creation and messaging;
 * Group roles management;
 * Channel creation and posting;
 * Channel roles management;
 * Channels posts commenting;
+* Searching for contacts, groups or channels.
