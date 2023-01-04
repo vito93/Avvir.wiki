@@ -28,4 +28,13 @@ MVP implementations implies development of the first versions of the following a
 * Middleware API service - C#, ASP.NET MVC WebApi 5 or higher. Provides Client2Database interaction;
 * Desktop client - C#, WPF. Used by users for messaging;
 
-
+# MVP Features List
+* User registration;
+* User authentication;
+* User's contact list, consisting of contacts, groups and channels;
+* User2User friend requests;
+* Group creation and messaging;
+* Group roles management;
+* Channel creation and posting;
+* Channel roles management;
+* Channels posts commenting;
