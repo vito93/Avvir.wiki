@@ -24,6 +24,8 @@ Channel is a "set" of readonly messages. Channel messages can have comments on t
 # Architecture elements
 MVP implementations implies development of the first versions of the following applications:
 
-* Database
-* Middleware API service
-* Desktop client
+* Database - MS SQL Server 2019 (compatibility level 160). Also includes database-side T-SQL logic inside the "api" schema;
+* Middleware API service - C#, ASP.NET MVC WebApi 5 or higher. Provides Client2Database interaction;
+* Desktop client - C#, WPF. Used by users for messaging;
+
+
